@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/myeo_n00/static/css/main.18e11287.css",
+    "main.js": "/myeo_n00/static/js/main.f5e0120b.js",
+    "static/js/879.41299453.chunk.js": "/myeo_n00/static/js/879.41299453.chunk.js",
+    "static/js/453.42145387.chunk.js": "/myeo_n00/static/js/453.42145387.chunk.js",
+    "service-worker.js": "/myeo_n00/service-worker.js",
+    "index.html": "/myeo_n00/index.html",
+    "main.18e11287.css.map": "/myeo_n00/static/css/main.18e11287.css.map",
+    "main.f5e0120b.js.map": "/myeo_n00/static/js/main.f5e0120b.js.map",
+    "879.41299453.chunk.js.map": "/myeo_n00/static/js/879.41299453.chunk.js.map",
+    "453.42145387.chunk.js.map": "/myeo_n00/static/js/453.42145387.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18e11287.css",
+    "static/js/main.f5e0120b.js"
+  ]
+}
